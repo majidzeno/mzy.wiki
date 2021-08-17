@@ -7,6 +7,6 @@ Once we've done some edits
  **// effect -> send files to the repo**
 ----------------------------------------------------------------
 **to go from branchA  to branchB **
--> git checkout branchB
+ - git checkout branchB
 **to create a new branch locally branchC**
--> git checkout -b branchC
+ - git checkout -b branchC
