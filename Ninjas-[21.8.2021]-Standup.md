@@ -4,8 +4,8 @@
 
 # Ziad 
 
-* **Last week:**
-* **Next week:**
+* **Last week:** Problem-solving at code wars, react checkpoint, Max course 
+* **Next week:** Instagram clone, jsx checkpoint 
 
 # Yara
 
