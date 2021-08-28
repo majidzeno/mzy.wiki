@@ -9,5 +9,5 @@
 
 # Yara
 
-* **Last week:**: 
+* **Last week:**
 
