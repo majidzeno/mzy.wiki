@@ -2,8 +2,8 @@
 
 # Rekaby
 * **Last week:** 
-   * Trained of css 
-   * read in react doc. 
+   * Practiced of css 
+   * Visited react doc. 
 * **Next week:**  
 
 # Ziad 
