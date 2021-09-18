@@ -9,7 +9,9 @@
 # Ziad 
 
 * **Last week:** 
+   * Start working on the todo list
 * **Next week:** 
+   * Finish todo list, start with react router
 
 # Yara
 
