@@ -4,7 +4,7 @@
 
 # Ziad 
 
-* **Last week:** 
+* **Last week:** Nuxt.js Course, SSR, React-router
 * **Next week:** 
 
 # Yara
