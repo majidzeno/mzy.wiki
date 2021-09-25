@@ -10,3 +10,8 @@
 
 * **Last week:** submitted the states checkpoint, over viewed react hooks 
 * **Next week:** 
+
+# Dina
+
+* **Last week:** 
+* **Next week:** Building a design with HTML & CSS at codepen.io  ,  ES6 till workshop
