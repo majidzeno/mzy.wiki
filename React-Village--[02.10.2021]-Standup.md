@@ -1,6 +1,6 @@
 | Name | Updates |
 |---|---|
-|  Yara |  Please write your updates here |
+|  Yara | over viewed react routers, will finish the routers checkpoint this week and redux |
 | Ziad |  Please write your updates here |
 | Rekaby  |  Please write your updates here |
 | Dina  |  Please write your updates here |
