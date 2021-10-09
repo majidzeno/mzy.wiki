@@ -4,4 +4,4 @@
 | Ziad |  Please write your updates here |
 | Rekaby  |  Please write your updates here |
 | Dina  |  Solving a checkpoint problem & Twitter mockup at codesandbox|
-| Doaa  |  Please write your updates here|
+| Doaa  |  Solving a checkpoint problem |
